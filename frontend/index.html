@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ML Model Comparison System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link 
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" 
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">ML-Select</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="upload.html">Upload Dataset</a></li>
+                <li class="nav-item"><a class="nav-link" href="train.html">Train Models</a></li>
+                <li class="nav-item"><a class="nav-link" href="predict.html">Predict</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero-section text-center">
+    <div class="container">
+        <h1 class="display-5 fw-bold">Machine Learning Algorithm Comparison</h1>
+        <p class="lead mt-3">
+            Upload a dataset, train multiple ML models, compare their performance,
+            and make predictions using the best model.
+        </p>
+
+        <div class="mt-4">
+            <a href="upload.html" class="btn btn-primary btn-lg me-2">
+                Start with Dataset Upload
+            </a>
+            <a href="train.html" class="btn btn-outline-secondary btn-lg">
+                Train Models
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Workflow Section -->
+<section class="container my-5">
+    <h2 class="text-center mb-4">Project Workflow</h2>
+
+    <div class="row text-center">
+        <div class="col-md-3">
+            <div class="card p-3 shadow-sm">
+                <h5>1. Upload Dataset</h5>
+                <p>Upload CSV dataset for training and testing.</p>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card p-3 shadow-sm">
+                <h5>2. Train Models</h5>
+                <p>Train Logistic, SVM, KNN, Naive Bayes, Tree models.</p>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card p-3 shadow-sm">
+                <h5>3. Compare Results</h5>
+                <p>Compare Accuracy, Precision, Recall, F1-score.</p>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card p-3 shadow-sm">
+                <h5>4. Make Predictions</h5>
+                <p>Best Model with downloadable file.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-light text-center py-3">
+    <p class="mb-0">
+        © 2026 | ML Algorithm Comparison | Research Project
+    </p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script 
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js">
+</script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+# FastAPI
+fastapi
+uvicorn
+
+# pip install fastapi uvicorn
+# to verify Installation 
+# pip show fastapi
+# pip show uvicorn
+
+# Data handling
+pandas
+numpy
+
+#pip install pandas numpy
+
+
+# Machine Learning
+scikit-learn
+joblib
+
+#pip install scikit-learn joblib
+
+
+# File upload support
+python-multipart
+
+#pip install python-multipart
+
+#verify Installation
+#python -c "import pandas, numpy, sklearn, joblib; print('All ML dependencies installed ✅')"
+
+
+
