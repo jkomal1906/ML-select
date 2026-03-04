@@ -19,33 +19,33 @@ The system evaluates models using structured preprocessing techniques and perfor
 # Algorithms Used
 
 The system compares the following supervised learning algorithms:
-Logistic Regression
-Decision Tree
-Random Forest
-Support Vector Machine (SVM)
-K-Nearest Neighbors (KNN)
-Naïve Bayes
+Logistic Regression,
+Decision Tree,
+Random Forest,
+Support Vector Machine (SVM),
+K-Nearest Neighbors (KNN),
+Naïve Bayes.
 
 The model with the highest evaluation score (accuracy) is selected automatically.
 
 # Tech Stack
-* Backend
-Python
-FastAPI
-Scikit-learn
-Pandas
-NumPy
-Uvicorn
+* Backend:
+Python,
+FastAPI,
+Scikit-learn,
+Pandas,
+NumPy,
+Uvicorn.
 
-* Frontend
-HTML
-CSS
-JavaScript
-Bootstrap
+* Frontend:
+HTML,
+CSS,
+JavaScript,
+Bootstrap.
 
-* Tools
-VS Code 
-Git & GitHub
+* Tools:
+VS Code,
+Git & GitHub.
 
 # Key Features
 
